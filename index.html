@@ -3,396 +3,197 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="DETAILX — демонстрационный сайт премиальной детейлинг-студии. Уход за кузовом и салоном автомобиля.">
-  <meta name="theme-color" content="#111111">
+  <meta name="description" content="DETAILX — концепция премиальной детейлинг-студии. Уход за кузовом и салоном автомобиля, полировка и защитные покрытия.">
+  <meta name="theme-color" content="#111214">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="DETAILX — Детали имеют значение">
+  <meta property="og:description" content="Профессиональный уход за автомобилем. Безупречный внешний вид и внимание к каждой детали.">
+  <meta property="og:image" content="hero.jpg">
   <title>DETAILX — Детали имеют значение</title>
-
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
-
 <body>
-
-  <!-- HEADER -->
-  <header class="header">
-    <div class="header-inner">
-      <a href="#home" class="logo">DETAIL<span>X</span></a>
-
-      <nav class="navigation">
+  <div class="page-progress" aria-hidden="true"></div>
+  <header class="header" id="top">
+    <div class="container header-inner">
+      <a class="logo" href="#top" aria-label="DETAILX — на главную">DETAIL<span>X</span><small>DETAILING STUDIO</small></a>
+      <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+      <nav class="navigation" aria-label="Основная навигация">
         <a href="#services">Услуги</a>
         <a href="#works">Наши работы</a>
         <a href="#about">О студии</a>
         <a href="#pricing">Цены</a>
         <a href="#faq">FAQ</a>
+        <a class="nav-contact" href="#contact">Связаться <span>↗</span></a>
       </nav>
-
-      <a href="#contacts" class="nav-contact">Связаться <span>↗</span></a>
-
-      <button class="menu-toggle" aria-label="Открыть меню">
-        <span></span>
-        <span></span>
-      </button>
     </div>
   </header>
 
   <main>
-
-    <!-- HERO -->
-    <section class="hero" id="home">
-      <div class="hero-image"></div>
-      <div class="hero-overlay"></div>
-
-      <div class="hero-content">
-        <div class="eyebrow">
-          <span></span> ДЕТЕЙЛИНГ НОВОГО УРОВНЯ
-        </div>
-
-        <h1>ДЕТАЛИ<br>ИМЕЮТ <span>ЗНАЧЕНИЕ.</span></h1>
-
-        <p>
-          Профессиональный уход за автомобилем.
-          Безупречный внешний вид и внимание к каждой детали.
-        </p>
-
+    <section class="hero">
+      <div class="hero-image" role="img" aria-label="Автомобиль с безупречно отполированным кузовом"></div>
+      <div class="hero-shade"></div>
+      <div class="container hero-content">
+        <p class="eyebrow"><span></span> ДЕТЕЙЛИНГ НОВОГО УРОВНЯ</p>
+        <h1>ДЕТАЛИ<br><em>ИМЕЮТ</em><br>ЗНАЧЕНИЕ.</h1>
+        <p class="hero-description">Профессиональный уход за автомобилем. Безупречный внешний вид и внимание к каждой детали.</p>
         <div class="hero-actions">
-          <a href="#services" class="btn btn-primary">Наши услуги <span>↗</span></a>
-          <a href="#works" class="btn btn-outline">Смотреть работы</a>
+          <a class="button button-primary" href="#services">Наши услуги <span>↗</span></a>
+          <a class="button button-ghost" href="#works">Смотреть работы</a>
         </div>
-
-        <div class="hero-note">КАЧЕСТВО. ТОЧНОСТЬ. СТИЛЬ.</div>
+        <p class="hero-note">КАЧЕСТВО. ТОЧНОСТЬ. СТИЛЬ.</p>
       </div>
-
-      <a href="#services" class="scroll-down">ЛИСТАЙТЕ ВНИЗ ↓</a>
+      <a class="scroll-down" href="#services">ЛИСТАЙТЕ ВНИЗ <span>↓</span></a>
     </section>
 
-    <!-- SERVICES -->
     <section class="section services" id="services">
-      <div class="section-heading reveal">
-        <div class="eyebrow"><span></span> ЧТО МЫ ДЕЛАЕМ</div>
-        <h2>УХОД, КОТОРЫЙ<br><span>ЗАМЕТЕН.</span></h2>
-        <p>Комплексные решения для сохранения идеального состояния вашего автомобиля.</p>
-      </div>
-
-      <div class="services-grid">
-
-        <article class="service-card reveal">
-          <div class="service-image">
-            <img src="service-1.jpg" alt="Детейлинг автомобиля">
-            <span class="service-number">01</span>
-          </div>
-          <div class="service-info">
-            <h3>Детейлинг-мойка</h3>
-            <p>Бережная очистка кузова, дисков и труднодоступных элементов автомобиля.</p>
-            <a href="#contacts">Подробнее <span>↗</span></a>
-          </div>
-        </article>
-
-        <article class="service-card reveal">
-          <div class="service-image">
-            <img src="service-2.jpg" alt="Полировка кузова">
-            <span class="service-number">02</span>
-          </div>
-          <div class="service-info">
-            <h3>Полировка кузова</h3>
-            <p>Восстановление блеска лакокрасочного покрытия и устранение мелких дефектов.</p>
-            <a href="#contacts">Подробнее <span>↗</span></a>
-          </div>
-        </article>
-
-        <article class="service-card reveal">
-          <div class="service-image">
-            <img src="service-3.jpg" alt="Защитное покрытие автомобиля">
-            <span class="service-number">03</span>
-          </div>
-          <div class="service-info">
-            <h3>Защитные покрытия</h3>
-            <p>Дополнительная защита кузова от внешних воздействий и сохранение блеска.</p>
-            <a href="#contacts">Подробнее <span>↗</span></a>
-          </div>
-        </article>
-
-        <article class="service-card reveal">
-            <div class="service-image">
-            <img src="service-4.jpg" alt="Уход за салоном автомобиля">
-            <span class="service-number">04</span>
-          </div>
-          <div class="service-info">
-            <h3>Детейлинг салона</h3>
-            <p>Глубокая очистка поверхностей и аккуратный уход за интерьером автомобиля.</p>
-            <a href="#contacts">Подробнее <span>↗</span></a>
-          </div>
-        </article>
-
+      <div class="container">
+        <div class="section-heading reveal">
+          <div><p class="eyebrow"><span></span> ЧТО МЫ ДЕЛАЕМ</p><h2>УХОД, КОТОРЫЙ<br><em>ЗАМЕТЕН.</em></h2></div>
+          <p class="section-lead">Комплексные решения для сохранения идеального состояния вашего автомобиля.</p>
+        </div>
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-image"><img src="service-1.jpg" alt="Детейлинг-мойка автомобиля" loading="lazy"><span class="service-number">01</span></div>
+            <div class="service-info"><h3>Детейлинг-мойка</h3><p>Бережная очистка кузова, дисков и труднодоступных элементов автомобиля.</p><a class="text-link service-book" href="#contact" data-service="Детейлинг-мойка">Подробнее <span>↗</span></a></div>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-image"><img src="service-2.jpg" alt="Полировка кузова автомобиля" loading="lazy"><span class="service-number">02</span></div>
+            <div class="service-info"><h3>Полировка кузова</h3><p>Восстановление блеска лакокрасочного покрытия и устранение мелких дефектов.</p><a class="text-link service-book" href="#contact" data-service="Полировка кузова">Подробнее <span>↗</span></a></div>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-image"><img src="service-3.jpg" alt="Защитное покрытие кузова" loading="lazy"><span class="service-number">03</span></div>
+            <div class="service-info"><h3>Защитные покрытия</h3><p>Дополнительная защита кузова от внешних воздействий и сохранение блеска.</p><a class="text-link service-book" href="#contact" data-service="Защитные покрытия">Подробнее <span>↗</span></a></div>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-image"><img src="service-4.jpg" alt="Уход за салоном автомобиля" loading="lazy"><span class="service-number">04</span></div>
+            <div class="service-info"><h3>Детейлинг салона</h3><p>Глубокая очистка поверхностей и аккуратный уход за интерьером автомобиля.</p><a class="text-link service-book" href="#contact" data-service="Детейлинг салона">Подробнее <span>↗</span></a></div>
+          </article>
+        </div>
       </div>
     </section>
 
-    <!-- WORKS -->
     <section class="section works" id="works">
-      <div class="section-heading reveal">
-        <div class="eyebrow"><span></span> НАШИ РАБОТЫ</div>
-        <h2>РЕЗУЛЬТАТ<br><span>ГОВОРИТ САМ ЗА СЕБЯ.</span></h2>
-        <p>Примеры визуального оформления и результатов детейлинг-ухода.</p>
+      <div class="container">
+        <div class="section-heading reveal">
+          <div><p class="eyebrow"><span></span> НАШИ РАБОТЫ</p><h2>РЕЗУЛЬТАТ<br><em>ГОВОРИТ САМ.</em></h2></div>
+          <p class="section-lead">Примеры визуального оформления и результатов детейлинг-ухода.</p>
+        </div>
+        <div class="works-grid">
+          <button class="work-card work-large reveal" type="button" data-full="work-1.jpg" aria-label="Открыть фотографию: Совершенство в деталях">
+            <img src="work-1.jpg" alt="Автомобиль после детейлинга" loading="lazy"><span class="work-overlay"><small>01 / DETAILING</small><strong>Совершенство в деталях</strong><i>↗</i></span>
+          </button>
+          <button class="work-card reveal" type="button" data-full="work-2.jpg" aria-label="Открыть фотографию: Бережный уход">
+            <img src="work-2.jpg" alt="Детали автомобиля после ухода" loading="lazy"><span class="work-overlay"><small>02 / CARE</small><strong>Бережный уход</strong><i>↗</i></span>
+          </button>
+          <button class="work-card reveal" type="button" data-full="work-3.jpg" aria-label="Открыть фотографию: Безупречный блеск">
+            <img src="work-3.jpg" alt="Автомобиль с блестящим кузовом" loading="lazy"><span class="work-overlay"><small>03 / STYLE</small><strong>Безупречный блеск</strong><i>↗</i></span>
+          </button>
+        </div>
+        <p class="demo-note">Демонстрационные изображения. Проект DETAILX является концепцией сайта.</p>
       </div>
-
-      <div class="works-grid">
-        <div class="work-card work-large reveal">
-          <img src="work-1.jpg" alt="Автомобиль после детейлинга">
-          <div class="work-caption">
-            <span>01 / DETAILING</span>
-            <h3>Совершенство в деталях</h3>
-          </div>
-        </div>
-
-        <div class="work-card reveal">
-          <img src="work-2.jpg" alt="Детали автомобиля">
-          <div class="work-caption">
-            <span>02 / CARE</span>
-            <h3>Бережный уход</h3>
-          </div>
-        </div>
-
-        <div class="work-card reveal">
-          <img src="work-3.jpg" alt="Автомобиль с блестящим кузовом">
-          <div class="work-caption">
-            <span>03 / STYLE</span>
-            <h3>Безупречный блеск</h3>
-          </div>
-        </div>
-      </div>
-
-      <p class="demo-note">Демонстрационные изображения. Проект DETAILX является концепцией сайта.</p>
     </section>
 
-    <!-- ABOUT -->
     <section class="section about" id="about">
-      <div class="about-grid">
-        <div class="about-image reveal">
-          <img src="about.jpg" alt="Работа специалиста по уходу за автомобилем">
-          <div class="image-label">DETAILX / PHILOSOPHY</div>
-        </div>
-
+      <div class="container about-grid">
+        <div class="about-visual reveal"><img src="about.jpg" alt="Специалист выполняет уход за автомобилем" loading="lazy"><div class="image-stamp">DETAILX<br><span>PHILOSOPHY</span></div></div>
         <div class="about-content reveal">
-          <div class="eyebrow"><span></span> О НАШЕМ ПОДХОДЕ</div>
-          <h2>НЕ ПРОСТО<br>УХОД.<br><span>ОТНОШЕНИЕ.</span></h2>
-
-          <p>
-            Автомобиль заслуживает большего, чем обычная мойка.
-            DETAILX — концепция детейлинг-студии, в которой
-            главное внимание уделяется качеству, аккуратности
-            и каждой мелочи.
-          </p>
-
-          <p>
-            Мы стремимся к результату, который заметен
-            с первого взгляда и ощущается в каждой детали.
-          </p>
-
-          <div class="about-stat">
-            <strong>100%</strong>
-            <span>ВНИМАНИЕ К ДЕТАЛЯМ</span>
-          </div>
+          <p class="eyebrow"><span></span> О НАШЕМ ПОДХОДЕ</p>
+          <h2>НЕ ПРОСТО<br>УХОД. <em>ОТНОШЕНИЕ.</em></h2>
+          <p>Автомобиль заслуживает большего, чем обычная мойка. DETAILX — концепция детейлинг-студии, в которой главное внимание уделяется качеству, аккуратности и каждой мелочи.</p>
+          <p>Мы стремимся к результату, который заметен с первого взгляда и ощущается в каждой детали.</p>
+          <div class="about-stat"><strong>100%</strong><span>ВНИМАНИЕ<br>К ДЕТАЛЯМ</span></div>
         </div>
       </div>
     </section>
 
-    <!-- FEATURES -->
     <section class="section features">
-      <div class="section-heading reveal">
-        <div class="eyebrow"><span></span> НАШИ ПРИНЦИПЫ</div>
-        <h2>ПОЧЕМУ <span>DETAILX?</span></h2>
-      </div>
-
-      <div class="features-grid">
-        <div class="feature reveal">
-          <span>01</span>
-          <h3>Внимание к деталям</h3>
-          <p>Аккуратная работа с каждой поверхностью и каждым элементом.</p>
-        </div>
-
-        <div class="feature reveal">
-          <span>02</span>
-          <h3>Продуманный подход</h3>
-          <p>Подбор процедур с учётом состояния и особенностей автомобиля.</p>
-        </div>
-
-        <div class="feature reveal">
-          <span>03</span>
-          <h3>Качество материалов</h3>
-          <p>Использование подходящих средств для ухода и защиты.</p>
-        </div>
-
-        <div class="feature reveal">
-          <span>04</span>
-          <h3>Комфорт клиента</h3>
-          <p>Понятная коммуникация и прозрачность на каждом этапе.</p>
+      <div class="container">
+        <div class="section-heading reveal"><div><p class="eyebrow"><span></span> НАШИ ПРИНЦИПЫ</p><h2>ПОЧЕМУ <em>DETAILX?</em></h2></div></div>
+        <div class="features-grid">
+          <article class="feature reveal"><span>01</span><h3>Внимание к деталям</h3><p>Аккуратная работа с каждой поверхностью и каждым элементом.</p></article>
+          <article class="feature reveal"><span>02</span><h3>Продуманный подход</h3><p>Подбор процедур с учётом состояния и особенностей автомобиля.</p></article>
+          <article class="feature reveal"><span>03</span><h3>Качество материалов</h3><p>Использование подходящих средств для ухода и защиты.</p></article>
+          <article class="feature reveal"><span>04</span><h3>Комфорт клиента</h3><p>Понятная коммуникация и прозрачность на каждом этапе.</p></article>
         </div>
       </div>
     </section>
 
-    <!-- PROCESS -->
     <section class="section process">
-      <div class="section-heading reveal">
-        <div class="eyebrow"><span></span> КАК МЫ РАБОТАЕМ</div>
-        <h2>ВСЁ <span>ПРОСТО.</span></h2>
-        <p>Понятный процесс от первого обращения до готового результата.</p>
-      </div>
-
-      <div class="process-grid">
-        <div class="process-item reveal">
-          <span>01</span>
-          <h3>Заявка</h3>
-          <p>Вы связываетесь с нами и рассказываете о задаче.</p>
-        </div>
-
-        <div class="process-item reveal">
-          <span>02</span>
-          <h3>Осмотр</h3>
-          <p>Определяем состояние автомобиля и необходимые работы.</p>
-        </div>
-
-        <div class="process-item reveal">
-          <span>03</span>
-          <h3>Работа</h3>
-          <p>Выполняем согласованные процедуры ухода.</p>
-        </div>
-
-        <div class="process-item reveal">
-          <span>04</span>
-          <h3>Результат</h3>
-          <p>Вы получаете автомобиль после проведённых работ.</p>
+      <div class="container">
+        <div class="section-heading reveal"><div><p class="eyebrow"><span></span> КАК МЫ РАБОТАЕМ</p><h2>ВСЁ <em>ПРОСТО.</em></h2></div><p class="section-lead">Понятный процесс от первого обращения до готового результата.</p></div>
+        <div class="process-grid">
+          <article class="process-item reveal"><span>01</span><h3>Заявка</h3><p>Вы связываетесь с нами и рассказываете о задаче.</p></article>
+          <article class="process-item reveal"><span>02</span><h3>Осмотр</h3><p>Определяем состояние автомобиля и необходимые работы.</p></article>
+          <article class="process-item reveal"><span>03</span><h3>Работа</h3><p>Выполняем согласованные процедуры ухода.</p></article>
+          <article class="process-item reveal"><span>04</span><h3>Результат</h3><p>Вы получаете автомобиль после проведённых работ.</p></article>
         </div>
       </div>
     </section>
 
-    <!-- PRICING -->
     <section class="section pricing" id="pricing">
-      <div class="section-heading reveal">
-        <div class="eyebrow"><span></span> СТОИМОСТЬ УСЛУГ</div>
-        <h2>ВЫБЕРИТЕ <span>СВОЙ УХОД.</span></h2>
-        <p>Пример оформления прайс-листа. Стоимость указана условно для демонстрации сайта.</p>
-      </div>
-
-      <div class="pricing-grid">
-        <article class="price-card reveal">
-          <div class="price-label">01 / BASIC</div>
-          <h3>Базовый уход</h3>
-          <p>Для поддержания чистоты автомобиля.</p>
-          <div class="price">от 3 000 ₽</div>
-          <ul>
-            <li>Детейлинг-мойка</li>
-            <li>Очистка дисков</li>
-            <li>Уход за внешними элементами</li>
-          </ul>
-          <a href="#contacts" class="btn btn-outline">Оставить заявку</a>
-        </article>
-
-        <article class="price-card price-featured reveal">
-          <div class="price-label">02 / PREMIUM</div>
-          <h3>Комплексный уход</h3>
-          <p>Комплекс процедур для обновления внешнего вида.</p>
-          <div class="price">от 8 000 ₽</div>
-          <ul>
-            <li>Детейлинг-мойка</li>
-            <li>Уход за кузовом</li>
-            <li>Очистка салона</li>
-            <li>Финишная обработка</li>
-          </ul>
-          <a href="#contacts" class="btn btn-primary">Оставить заявку</a>
-        </article>
-
-        <article class="price-card reveal">
-          <div class="price-label">03 / MAXIMUM</div>
-          <h3>Полный детейлинг</h3>
-          <p>Максимальное внимание к кузову и интерьеру.</p>
-          <div class="price">от 15 000 ₽</div>
-          <ul>
-            <li>Комплексная мойка</li>
-            <li>Полировка кузова</li>
-            <li>Уход за салоном</li>
-            <li>Защитная обработка</li>
-          </ul>
-          <a href="#contacts" class="btn btn-outline">Оставить заявку</a>
-        </article>
-      </div>
-    </section>
-
-    <!-- FAQ -->
-    <section class="section faq" id="faq">
-      <div class="faq-grid">
-        <div class="faq-intro reveal">
-          <div class="eyebrow"><span></span> FAQ</div>
-          <h2>ЕСТЬ <span>ВОПРОСЫ?</span></h2>
-          <p>Ответы на популярные вопросы о детейлинге и уходе за автомобилем.</p>
+      <div class="container">
+        <div class="section-heading reveal"><div><p class="eyebrow"><span></span> СТОИМОСТЬ УСЛУГ</p><h2>ВЫБЕРИТЕ<br><em>СВОЙ УХОД.</em></h2></div><p class="section-lead">Пример оформления прайс-листа. Стоимость указана условно для демонстрации сайта.</p></div>
+        <div class="pricing-grid">
+          <article class="price-card reveal"><p class="price-kicker">01 / BASIC</p><h3>Базовый уход</h3><p class="price-description">Для поддержания чистоты автомобиля.</p><div class="price">от 3 000 <small>₽</small></div><ul><li>Детейлинг-мойка</li><li>Очистка дисков</li><li>Уход за внешними элементами</li></ul><a href="#contact" class="button button-outline price-select" data-service="Базовый уход">Оставить заявку <span>↗</span></a></article>
+          <article class="price-card price-featured reveal"><div class="recommend-label">★ РЕКОМЕНДУЕМ</div><p class="price-kicker">02 / PREMIUM</p><h3>Комплексный уход</h3><p class="price-description">Комплекс процедур для обновления внешнего вида.</p><div class="price">от 8 000 <small>₽</small></div><ul><li>Детейлинг-мойка</li><li>Уход за кузовом</li><li>Очистка салона</li><li>Финишная обработка</li></ul><a href="#contact" class="button button-primary price-select" data-service="Комплексный уход">Оставить заявку <span>↗</span></a></article>
+          <article class="price-card reveal"><p class="price-kicker">03 / MAXIMUM</p><h3>Полный детейлинг</h3><p class="price-description">Максимальное внимание к кузову и интерьеру.</p><div class="price">от 15 000 <small>₽</small></div><ul><li>Комплексная мойка</li><li>Полировка кузова</li><li>Уход за салоном</li><li>Защитная обработка</li></ul><a href="#contact" class="button button-outline price-select" data-service="Полный детейлинг">Оставить заявку <span>↗</span></a></article>
         </div>
-
-        <div class="faq-list reveal">
-          <details>
-            <summary>Что такое детейлинг?</summary>
-            <p>Это комплекс процедур по тщательному уходу, очистке и защите автомобиля.</p>
-          </details>
-
-          <details>
-            <summary>Сколько времени занимает работа?</summary>
-            <p>Продолжительность зависит от выбранной услуги, состояния автомобиля и объёма работ.</p>
-          </details>
-
-          <details>
-            <summary>Можно ли заказать только одну услугу?</summary>
-            <p>Да, можно выбрать отдельную процедуру в зависимости от ваших задач.</p>
-          </details>
-
-          <details>
-            <summary>Как узнать точную стоимость?</summary>
-            <p>Стоимость определяется после уточнения модели автомобиля и необходимого объёма работ.</p>
-          </details>
-          </div>
+        <p class="demo-note">Цены приведены исключительно как демонстрационный пример и не являются реальным коммерческим предложением.</p>
       </div>
     </section>
 
-    <!-- CONTACTS -->
-    <section class="section contact-section" id="contacts">
-      <div class="contact-inner reveal">
-        <div class="eyebrow"><span></span> СВЯЗАТЬСЯ С НАМИ</div>
-        <h2>ВАШ АВТОМОБИЛЬ<br>ЗАСЛУЖИВАЕТ <span>ЛУЧШЕГО.</span></h2>
-        <p>Оставьте заявку, чтобы обсудить подходящий вариант ухода.</p>
+    <section class="section faq" id="faq">
+      <div class="container faq-grid">
+        <div class="faq-intro reveal"><p class="eyebrow"><span></span> FAQ</p><h2>ЕСТЬ<br><em>ВОПРОСЫ?</em></h2><p>Ответы на популярные вопросы о детейлинге и уходе за автомобилем.</p></div>
+        <div class="faq-list">
+          <details class="faq-item reveal"><summary>Что такое детейлинг?<span>+</span></summary><p>Это комплекс процедур по тщательному уходу, очистке и защите автомобиля.</p></details>
+          <details class="faq-item reveal"><summary>Сколько времени занимает работа?<span>+</span></summary><p>Продолжительность зависит от выбранной услуги, состояния автомобиля и объёма работ.</p></details>
+          <details class="faq-item reveal"><summary>Можно ли заказать только одну услугу?<span>+</span></summary><p>Да, можно выбрать отдельную процедуру в зависимости от ваших задач.</p></details>
+          <details class="faq-item reveal"><summary>Как узнать точную стоимость?<span>+</span></summary><p>Стоимость определяется после уточнения модели автомобиля и необходимого объёма работ.</p></details>
+        </div>
+      </div>
+    </section>
 
-        <form class="contact-form" id="contactForm">
-          <input type="text" name="name" placeholder="Ваше имя" required>
-          <input type="tel" name="phone" placeholder="Номер телефона" required>
-          <select name="service" required>
-            <option value="" disabled selected>Выберите услугу</option>
-            <option>Детейлинг-мойка</option>
-            <option>Полировка кузова</option>
-            <option>Защитные покрытия</option>
-            <option>Детейлинг салона</option>
-            <option>Комплексный уход</option>
-          </select>
-          <button type="submit" class="btn btn-primary">Отправить заявку <span>↗</span></button>
-          <p class="form-message" aria-live="polite"></p>
+    <section class="section contact-section" id="contact">
+      <div class="container contact-inner">
+        <div class="contact-copy reveal"><p class="eyebrow"><span></span> СВЯЗАТЬСЯ С НАМИ</p><h2>ВАШ АВТОМОБИЛЬ<br><em>ЗАСЛУЖИВАЕТ</em><br>ЛУЧШЕГО.</h2><p>Оставьте заявку, чтобы обсудить подходящий вариант ухода.</p><a class="contact-email" href="mailto:detailx.original@gmail.com">detailx.original@gmail.com ↗</a></div>
+        <form class="contact-form reveal" id="contactForm" action="https://formsubmit.co/detailx.original@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="Новая заявка с сайта DETAILX">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="text" name="_honey" class="honey-field" tabindex="-1" autocomplete="off">
+          <label for="customerName">Ваше имя</label><input id="customerName" type="text" name="Имя" placeholder="Как к вам обращаться?" required minlength="2">
+          <label for="customerPhone">Номер телефона</label><input id="customerPhone" type="tel" name="Телефон" placeholder="+7 (___) ___-__-__" required>
+          <label for="customerService">Какая услуга интересует?</label><select id="customerService" name="Услуга" required><option value="" selected disabled>Выберите услугу</option><option>Детейлинг-мойка</option><option>Полировка кузова</option><option>Защитные покрытия</option><option>Детейлинг салона</option><option>Базовый уход</option><option>Комплексный уход</option><option>Полный детейлинг</option><option>Пока не определился</option></select>
+          <label class="consent"><input type="checkbox" name="Согласие на обработку данных" value="Да" required><span>Согласен на обработку данных для ответа на заявку и ознакомлен с <a href="privacy.html" target="_blank" rel="noopener">политикой конфиденциальности</a>.</span></label>
+          <button class="button button-primary submit-button" type="submit">Отправить заявку <span>↗</span></button>
+          <p class="form-note">Демонстрационный проект. Перед реальным использованием необходимо проверить настройки отправки и документы о персональных данных.</p>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
         </form>
-
-        <p class="demo-note">Демонстрационная форма. Отправка заявок не подключена.</p>
       </div>
     </section>
-
   </main>
 
-  <!-- FOOTER -->
   <footer class="footer">
-    <div class="footer-top">
-      <a href="#home" class="logo">DETAIL<span>X</span></a>
-      <p>ДЕТАЛИ ИМЕЮТ ЗНАЧЕНИЕ.</p>
-      <a href="#home" class="back-top">НАВЕРХ ↑</a>
-    </div>
-
-    <div class="footer-bottom">
-      <span>© 2026 DETAILX. DEMO PROJECT.</span>
-      <span>СОЗДАНО С ВНИМАНИЕМ К ДЕТАЛЯМ.</span>
-    </div>
+    <div class="container footer-top"><a class="logo" href="#top">DETAIL<span>X</span><small>DETAILING STUDIO</small></a><p>ДЕТАЛИ ИМЕЮТ ЗНАЧЕНИЕ.</p><a class="back-top" href="#top">НАВЕРХ ↑</a></div>
+    <div class="container footer-bottom"><span>© 2026 DETAILX. DEMO PROJECT.</span><span>СОЗДАНО С ВНИМАНИЕМ К ДЕТАЛЯМ.</span><a href="privacy.html">Политика конфиденциальности</a></div>
   </footer>
 
-  <script src="script.js"></script>
+  <a class="floating-cta" href="#contact" aria-label="Перейти к форме заявки">Записаться <span>↗</span></a>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" type="button" aria-label="Закрыть изображение">×</button>
+    <button class="lightbox-prev" type="button" aria-label="Предыдущее изображение">‹</button>
+    <img src="" alt="Увеличенное изображение работы">
+    <button class="lightbox-next" type="button" aria-label="Следующее изображение">›</button>
+  </div>
 </body>
 </html>
